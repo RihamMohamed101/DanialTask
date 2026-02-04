@@ -1,0 +1,89 @@
+@media (min-width: 576px) {
+
+  #service .service-row .box  {
+    width: 47%;
+  }
+
+  #social .social-row {
+    flex-direction: row;
+  }
+
+  #teams .team-row {
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+
+  }
+
+    #teams .team-row .box {
+      width: 45%;
+    }
+}
+
+@media (min-width: 768px) {
+  nav .nav-logo button {
+    display: none;
+  }
+
+  nav .nav-content {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  nav .nav-content .nav-links {
+    flex-direction: row;
+     background-color: transparent;
+     margin-top: 0;
+  }
+
+  .nav-link-container {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  #portofolio .portoflio-row  .box {
+    width: 45%;
+    margin-left: 10px;
+  }
+
+   #teams .team-row .box {
+    width: 31%;
+   }
+
+   #contact .contact-row {
+    flex-direction: row;
+    justify-content: space-evenly;
+   }
+
+   #contact .contact-row .box {
+    width: 30%;
+   }
+
+ 
+
+}
+
+@media (min-width: 992px) {
+
+   #about .about-cont {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  #about .about-cont .info {
+    width: 70%;
+  }
+
+  #service .service-row .box  {
+    width: 31%;
+  }
+
+  #portofolio .portoflio-row  .box {
+    width: 30%;
+  }
+  
+}
+
+@media (min-width: 1200px) {
+}
